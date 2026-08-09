@@ -36,7 +36,7 @@ function getCourseAndTeacherInfo() {
   if (!courseSelect || !teacherSelect) {
     return {
       success: false,
-      error: 'Course or teacher select elements not found on the page'
+      error: 'Course or teacher select elements not found on the page. Ter may not be opened yet.'
     };
   }
   

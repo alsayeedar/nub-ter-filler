@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', async function() {
   // Check if current tab is the TER form page
   try {
     const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
-    const targetUrl = 'http://182.160.97.196:8088/studentportal/questionAnswer/create';
+    const targetUrl = 'http://103.17.36.65:8088/studentportal/questionAnswer/create';
     
     if (tab.url === targetUrl || tab.url.startsWith(targetUrl)) {
       // Show content for TER form page

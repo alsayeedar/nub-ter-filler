@@ -26,7 +26,7 @@ NUB TER Filler automates the teacher evaluation form submission by allowing stud
 - Custom comment support for detailed feedback
 
 **Security & Privacy**
-- Only works on the official NUB TER form page (`http://182.160.97.196:8088/studentportal/questionAnswer/create`)
+- Only works on the official NUB TER form page (`http://103.17.36.65:8088/studentportal/questionAnswer/create`)
 - Validates course and teacher selection before proceeding
 - No data sent to external servers - everything stays local
 - Uses Chrome's built-in storage API for preference management
